@@ -1,0 +1,20 @@
+{
+  "name": "test-monorepo-ts7",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clean": "git clean -dfqX -- node_modules packages/**/node_modules",
+    "tsc": "tsc"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.22.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@test/second",
+  "version": "0.0.0",
+  "description": "second example",
+  "type": "module",
+  "dependencies": {
+    "@test/first": "workspace:*"
+  },
+  "main": "./src/index.ts"
+}

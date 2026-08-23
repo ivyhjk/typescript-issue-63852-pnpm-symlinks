@@ -1,0 +1,7 @@
+{
+  "name": "@test/first",
+  "version": "0.0.0",
+  "description": "first example",
+  "type": "module",
+  "main": "./src/index.ts"
+}
