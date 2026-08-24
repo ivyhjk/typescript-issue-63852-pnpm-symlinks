@@ -1,5 +1,17 @@
 {
   "js/ts.experimental.useTsgo": true,
-  "js/ts.tsdk.path": "./node_modules/typescript",
-  "js/ts.suggest.autoImports": true
+  "js/ts.suggest.autoImports": true,
+  "js/ts.tsdk.path": "/tmp/ts/built/local",
+  /**
+   * fix in "main" branch at 2026-08-11, with this commit: https://github.com/microsoft/TypeScript/commit/fa1c7c270ef0cae8084cf9ce25f9d02f9d70928f
+   *
+   * Steps to build locally:
+   *   1. `git clone git@github.com:microsoft/TypeScript.git /tmp/TypeScript`
+   *   2. `cd /tmp/TypeScript`
+   *   3. `git checkout main`
+   *   4. `npm ci`
+   *   5. `npm run build`
+   *   6. In VSCode, run (CTRL+shift+P, in ubuntu) "TypeScript: Select TypeScript Version" and select "Use Workspace Version".
+   */
+  "js/ts.tsdk.additionalLocations": ["/tmp/ts/built/local"],
 }
